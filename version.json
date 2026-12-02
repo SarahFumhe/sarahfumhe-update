@@ -1,8 +1,8 @@
 
 {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "https://github.com/SarahFumhe/sarahfumhe-update/releases/download/v1.0/Drag_BikePDH.apk",
-  "sha256": "b65b93920e51846a5b8524e3829aed4959d01bf15ffcef02c0df435e2f2829cd",
-  "notes": "First release"
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apkUrl": "https://github.com/SarahFumhe/sarahfumhe-update/releases/download/v1.1/Drag_BikePDH.apk",
+  "sha256": "ccede1ea18b309a479a217c00e09627e93bd1deb988c6aa4e62d19d97ca5d256",
+  "notes": "New Update"
 }
